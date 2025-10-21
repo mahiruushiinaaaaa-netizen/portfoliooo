@@ -1,0 +1,87 @@
+.iframe-placeholder {
+  /* Use site variables for consistent dark theme look */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  /* Use relative sizing for better embedding */
+  width: 100%; 
+  max-width: 650px; /* Max size constraint */
+  height: 450px; /* Reduced height to better match typical game/video aspect ratios */
+
+  background: var(--card); /* Dark card background */
+  color: var(--text); 
+  border-radius: var(--radius);
+  border: 1px solid var(--glass-border);
+  cursor: pointer;
+  
+  /* Use accent for a subtle glow transition */
+  transition: all 0.3s ease;
+}
+
+.iframe-placeholder:hover {
+  background: var(--bg); /* Slightly darker/more recessive on hover */
+  border-color: var(--accent); /* Neon border glow */
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.iframe-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* Placeholder Content Styling */
+.iframe-placeholder .play-icon {
+    font-size: 3rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    pointer-events: none; /* Allows click-through to the placeholder */
+}
+.iframe-placeholder p {
+    color: var(--muted);
+    font-weight: 600;
+    pointer-events: none;
+}
+
+/* --- Game Controls --- */
+.game-controls {
+  display: flex;
+  justify-content: space-between;
+  width: 100%; /* Make controls full width of its parent */
+  max-width: 650px; /* Match max-width of placeholder */
+  margin-bottom: 1rem;
+  margin-top: 1rem; /* Added space above controls */
+  padding: 0 1rem; /* Small padding if needed for alignment */
+}
+
+.game-controls button {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--glass-border); /* Clean border */
+  padding: 0.7rem 1.2rem; /* Larger padding for better touch/click area */
+  border-radius: 4px; /* Sharper corners */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.game-controls button:hover {
+  background: var(--accent); /* Highlight on hover */
+  color: var(--bg); /* Invert text color */
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Iframe optimization (Keep this as is) */
+iframe {
+  will-change: transform;
+  backface-visibility: hidden;
+  border: 1px solid var(--glass-border); /* Added clean border to the iframe itself */
+  border-radius: var(--radius);
+}

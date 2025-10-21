@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+
+    <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="gamestyle.css">
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <div class="brand">
+          <h1 class="tittle">My Portfolio</h1>
+          <h1 class="sr-only">My Portfolio</h1>
+        </div>
+
+        <button
+          class="theme-toggle"
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          <svg
+            class="moon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg
+            class="sun"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          class="hamburger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <div class="nav-links" role="navigation" aria-label="Main Navigation">
+          <a href="#home">Home</a>
+          <a href="#resume">Resume</a>
+          <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
+          <a href="#education">Education</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="intro container">
+      <div class="hero fade-up">
+        <div>
+         
+          <h1 class="intro-title">
+            Hello, I'm <span id="name">Daryll Velonio</span>
+          </h1>
+          <div class="spacer-sm"></div>
+          <h2 class="muted">
+            I'm <span class="typing" id="typing"></span
+            ><span class="typing-cursor" aria-hidden="true"></span>
+          </h2>
+          <p class="muted">
+           I design modern, user-focused websites with Figma
+            and develop engaging, visually rich games using Unity
+             and Blender. My goal is to merge design and 
+             development into seamless, interactive experiences
+              that captivate users.
+          </p>
+
+          <!-- Works button -->
+          <a href="#work" class="works">My Works</a>
+
+          <!-- ✅ Social Media Icons -->
+          <div class="social-links">
+            <a
+              href="https://github.com/mahiruushiinaaaaa-netizen"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/YourProfile"
+              target="_blank"
+              aria-label="LinkedIn"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a
+              href="https://facebook.com/YourProfile"
+              target="_blank"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile image -->
+        <div class="avatar-wrap">
+          <div class="avatar-ring rotate"></div>
+          <div class="avatar-inner">
+            <img
+              src="./images/mathilda3.png"
+              alt="Profile Picture"
+              class="profile-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== RESUME SECTION ========== -->
+    <section id="resume" class="container">
+      <h2 class="fade-up">Resume</h2>
+      <div class="card fade-up">
+        <h3>Daryll Velonio</h3>
+        <p>
+          Passionate game and web developer skilled in Unity, Blender, and Figma. 
+          Experienced in creating interactive, visually compelling experiences that combine 
+          design and technology.
+        </p>
+
+        <div class="resume-details">
+          <h4>Experience</h4>
+          <ul>
+            <li><strong>Game Developer Intern</strong> – Created a 3D horror prototype using Unity and Blender.</li>
+            <li><strong>UI/UX Designer</strong> – Designed responsive interfaces with Figma for personal and client projects.</li>
+          </ul>
+
+          <h4>Education</h4>
+          <ul>
+            <li><strong>BS Information Technology</strong> – Davao del Sur State College</li>
+            <li><strong>High School</strong> – Lower Bala National High School</li>
+          </ul>
+
+          <h4>Technical Skills</h4>
+          <ul>
+            <li>Unity, Blender, Godot</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Figma, UI/UX Design</li>
+          </ul>
+
+          <a href="resume.pdf" class="works" download>Download Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+
+<section id="skills" class="container">
+  <h2 class="fade-up">Skills</h2>
+  <div class="grid fade-up skills-grid">
+    <div class="card skill-item">
+      <i class="fab fa-html5 skill-icon" style="color:#e34f26;"></i>
+      <p>HTML5</p>
+    </div>
+    <div class="card skill-item">
+      <i class="fab fa-css3-alt skill-icon" style="color:#264de4;"></i>
+      <p>CSS3</p>
+    </div>
+    <div class="card skill-item">
+      <i class="fab fa-figma skill-icon" style="color:#f24e1e;"></i>
+      <p>Figma</p>
+    </div>
+    <div class="card skill-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" alt="Blender" class="skill-icon-img">
+      <p>Blender</p>
+    </div>
+    <div class="card skill-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Unity_2021.svg" alt="Unity" class="skill-icon-img">
+      <p>Unity</p>
+    </div>
+    <div class="card skill-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Godot_icon.svg" alt="Godot" class="skill-icon-img">
+      <p>Godot</p>
+    </div>
+  </div>
+ </section>
+
+  <section id="services">
+  <h2 class="section-title">My Services</h2>
+  <p class="section-subtitle">What I do as a Game Developer</p>
+
+  <div class="services-container">
+    <div class="service-card">
+      <div class="icon">
+        <i class="fa-solid fa-gamepad"></i>
+      </div>
+      <h3>Game Development</h3>
+      <p>
+        I design and build immersive games using Unity — focusing on gameplay mechanics,
+        performance optimization, and smooth user experience.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">
+        <i class="fa-solid fa-cube"></i>
+      </div>
+      <h3>3D Modeling & Animation</h3>
+      <p>
+        I create detailed 3D assets and animations using Blender, giving life to
+        characters and environments that enhance player immersion.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">
+        <i class="fa-solid fa-palette"></i>
+      </div>
+      <h3>Game UI / UX Design</h3>
+      <p>
+        I design intuitive and stylish game interfaces using Figma — blending creativity
+        and usability to craft engaging player experiences.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ========== EDUCATION SECTION ========== -->
+    <section id="education" class="container">
+      <h2 class="fade-up">Educational Background</h2>
+      <div class="card fade-up">
+        <h3>Third Year BSIT Student</h3>
+        <p>I’m pursuing a Bachelor of
+           Science in Information Technology
+            (BSIT) at Davao del Sur State College
+             (DSSC).<br> I graduated from Lower Bala National 
+             High School and continued my studies in technology
+              and development at DSSC.</p>
+        </p>
+      </div>
+      
+    </section>
+<!-- ========== WORK SECTION ========== -->
+<section id="work" class="container">
+  <h2 class="fade-up">My Work</h2>
+  <div class="grid fade-up">
+
+    <!-- Project 1 -->
+    <div class="card">
+      <h3>Simple shooting game</h3>
+      <p>Developed a simple Shooting game with Unity and Blender.</p>
+      <div class="iframe-placeholder" onclick="loadGame(this)">
+        <p>▶ Click to load game</p>
+        <div class="iframe-thumbnail">
+          <img src="./images/image.png" alt="Click to load game" width="600" height="500">
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card">
+      <h3>Project 2</h3>
+      <p>A featured project showcasing my creative and technical work.</p>
+      <div class="iframe-placeholder" onclick="window.location.href='projects/projects.html'">
+        <p>▶ Click to view project</p>
+        <div class="iframe-thumbnail">
+          <img src="./images/projects.png" alt="Project 2 Display" width="600" height="500">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="container">
+      <h2 class="fade-up">Contact Me</h2>
+      <form class="fade-up">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+        
+      </form>
+      <div class="social-links">
+            <a
+              href="https://github.com/mahiruushiinaaaaa-netizen"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/YourProfile"
+              target="_blank"
+              aria-label="LinkedIn"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a
+              href="https://facebook.com/YourProfile"
+              target="_blank"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+    </section>
+    
+    <!-- ========== FOOTER ========== -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Daryll Velonio. All rights reserved.</p>
+        <div class="footer-links">
+       
+      </div>
+      
+    </footer>
+    <script src="gamecontroller.js"></script>
+ <script src="script.js"></script>
+ <script src="chatbotscript.js"></script>
+    <!-- ========== SCRIPT ========== -->
+   
+    <!-- ========== SIMPLE CHATBOT ========== -->
+<div class="chatbot-container" id="chatbot">
+  <div class="chatbot-header" onclick="toggleChat()">
+    💬 Chat with Me
+  </div>
+  <div class="chatbot-body" id="chatbot-body">
+    <div class="chatbot-messages" id="chatbot-messages"></div>
+    <div class="chatbot-input">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Type a question..."
+        onkeypress="handleKeyPress(event)"
+      />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>
+ 
